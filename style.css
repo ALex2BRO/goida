@@ -1,0 +1,25 @@
+.mainTitle {
+    text-align: center;
+    color: rgb(32, 161, 0);
+    background-color: rgb(17, 87, 0);
+    margin: 0px;
+    padding: 10px;
+
+}
+
+.header {
+    background-color: rgb(255, 255, 255);
+    height: 50px;
+    margin: 0px;
+    padding: 0;
+    font-style: inherit;
+}
+
+.body {
+    margin: 0px;
+    background-color: aliceblue;
+}
+
+.text{
+    padding: 20px;
+}
